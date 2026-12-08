@@ -1,16 +1,19 @@
-## Hi there 👋
+# Bonjour, je suis Anys Igueblalene
 
-<!--
-**Anys310/Anys310** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Étudiant en informatique au **Collège Ahuntsic**.
 
-Here are some ideas to get you started:
+## Mes compétences
+- Linux (Ubuntu)
+- - Bash et ligne de commande
+- Windows
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Mes commandes préférées
+```
+ls -l
+mkdir projets
+chmod u+x appel.sh
+
+
+## Me joindre
+[Mon  LinkedIn]
+(https://www.linkedin.com/in/anys-igueblalene/)
